@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+build/
+
+# Environment
+.env*
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
